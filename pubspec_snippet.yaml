@@ -1,0 +1,21 @@
+# أضِف هذه الاعتمادات في pubspec.yaml (flutter pub add ...):
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any                              # الإصدار الذي يطلبه flutter_localizations
+  shared_preferences: ^2.3.0
+  timezone: ^0.10.0
+  local_auth: ^2.3.0             # البصمة/الوجه (واجهة AuthenticationOptions)
+  flutter_secure_storage: any    # تخزين بصمة النقش مشفّرًا
+  crypto: any
+  # flutter_local_notifications: أبقِ الإصدار الموجود عندك (الكود يطابق واجهته القديمة)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0   # يطلبه analysis_options.yaml (أو احذف سطر include منه)
+
+# ضع ملفات الصوت (bell.wav, beep.wav, calm.wav, alarm.wav) في مجلد sounds/ بجذر المشروع
+# ثم شغّل:  dart run tool/setup_android.dart

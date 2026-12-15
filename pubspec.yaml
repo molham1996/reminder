@@ -1,0 +1,28 @@
+name: reminder_premium
+description: Arabic task reminder application
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_local_notifications: ^17.2.4
+  shared_preferences: ^2.3.2
+  intl: ^0.20.3
+  timezone: ^0.9.4
+  local_auth: 2.3.0
+  flutter_secure_storage: ^11.2.0
+  crypto: ^3.0.8
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
